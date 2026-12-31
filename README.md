@@ -1,8 +1,8 @@
-# Ammo Plus
+# Workout Plus
 
 A story mode mod for GTA VI (VISE) by **OfficerDoofy**.
 
-Carry 5 times more of every kind of ammo, grenades and rockets included. You can set it from 1x to 30x in a small settings file.
+A realistic level 3 program for the treadmill and the exercise bike: warm-up, medium pace, a long hard part and a cool-down. Length and parts can be changed in a small settings file.
 
 ## Download
 
@@ -24,7 +24,7 @@ Please open an [issue](../../issues) or leave a comment on the mod page. For bug
 ## Credits
 
 - Built with the VISE SDK by letilav0
-- Idea from a player in the comments. Thank you!
+- Idea by Summer515
 
 ## Permissions
 

@@ -1,4 +1,4 @@
-Ammo Plus is built with the VISE SDK (https://github.com/letilav0/VISE):
+Workout Plus is built with the VISE SDK (https://github.com/letilav0/VISE):
 
 MIT License
 
